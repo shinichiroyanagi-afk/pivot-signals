@@ -1,15 +1,5 @@
 [
   {
-    "date": "2025-12-19",
-    "score": 55.8,
-    "n_events": 104,
-    "score_prov": 55.0,
-    "n_events_prov": 129,
-    "def": "bh3-a-w20-g5-secondpivot-s2",
-    "structure_version": "v2",
-    "price_basis": "raw"
-  },
-  {
     "date": "2025-12-22",
     "score": 58.5,
     "n_events": 106,
@@ -2515,6 +2505,16 @@
     "n_events": 71,
     "score_prov": 54.9,
     "n_events_prov": 113,
+    "def": "bh3-a-w20-g5-secondpivot-s2",
+    "structure_version": "v2",
+    "price_basis": "raw"
+  },
+  {
+    "date": "2026-12-22",
+    "score": 50.7,
+    "n_events": 71,
+    "score_prov": 46.1,
+    "n_events_prov": 115,
     "def": "bh3-a-w20-g5-secondpivot-s2",
     "structure_version": "v2",
     "price_basis": "raw"
