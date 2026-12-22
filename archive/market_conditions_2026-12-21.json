@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-21",
-  "generated_at": "2026-12-21T21:31:59.977974+00:00",
+  "generated_at": "2026-12-22T08:51:17.275980+00:00",
   "overall_status": "Neutral",
   "indices": [
     {
@@ -34,7 +34,7 @@
       "ema21_ref": 715.51,
       "bullish": true,
       "status": "bullish",
-      "volume_day_pct": -53.8
+      "volume_day_pct": -51.0
     },
     {
       "ticker": "QQQ",
@@ -45,7 +45,7 @@
       "ema21_ref": 649.14,
       "bullish": true,
       "status": "bullish",
-      "volume_day_pct": -33.4
+      "volume_day_pct": -32.4
     },
     {
       "ticker": "SOXX",
@@ -56,7 +56,7 @@
       "ema21_ref": 136.5,
       "bullish": true,
       "status": "bullish",
-      "volume_day_pct": 4.9
+      "volume_day_pct": 6.7
     },
     {
       "ticker": "IWM",
@@ -67,15 +67,15 @@
       "ema21_ref": 265.76,
       "bullish": true,
       "status": "bullish",
-      "volume_day_pct": -37.5
+      "volume_day_pct": -35.9
     },
     {
       "ticker": "^VIX",
       "name": "Volatility",
-      "close": 17.0,
-      "day_pct": -2.24,
+      "close": 17.56,
+      "day_pct": 3.29,
       "ema21_basis": "high",
-      "ema21_ref": 24.05,
+      "ema21_ref": 23.46,
       "bullish": true,
       "status": "bullish",
       "volume_day_pct": null
@@ -384,7 +384,7 @@
       "rank_1d": 72,
       "rank_1w": 49,
       "rank_1m": 44,
-      "day_pct": -0.92,
+      "day_pct": -0.91,
       "dist_52w_high_pct": -19.13
     },
     {
@@ -527,7 +527,7 @@
       "rank_1d": 33,
       "rank_1w": 41,
       "rank_1m": 46,
-      "day_pct": 0.41,
+      "day_pct": 0.42,
       "dist_52w_high_pct": -28.8
     },
     {
