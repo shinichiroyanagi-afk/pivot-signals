@@ -2510,10 +2510,10 @@
     "price_basis": "raw"
   },
   {
-    "date": "2026-12-22",
-    "score": 50.7,
+    "date": "2026-12-23",
+    "score": 54.9,
     "n_events": 71,
-    "score_prov": 46.1,
+    "score_prov": 53.9,
     "n_events_prov": 115,
     "def": "bh3-a-w20-g5-secondpivot-s2",
     "structure_version": "v2",
