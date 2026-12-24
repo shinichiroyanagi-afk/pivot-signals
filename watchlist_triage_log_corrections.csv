@@ -1,0 +1,17 @@
+as_of,ticker,cards,n_cards,multi3,class,reasons,rs_rating,phase,rt1_today,rt2_today,dist_ema21low_adr_mult,atrx_sma50,vr50,gap_atr,next_earnings,p2_flag,r20b_interval_today,m1,close,adr_pct,config_version,rulebook_version,structure_version,price_basis,backfilled
+2026-12-23,ANET,pp2_5d;momentum97,2,0,W,NO_BREAK;EXT,100,3,0,0,3.46991,4.73458,0.574458,-0.196603,2027-02-09,1,,on,231.83,4.8443,watchlist_config v15,v1.2,v2,raw,1
+2026-12-23,ANF,ll_hl_2nd_today,1,0,B,R20B_Y,85.7143,2,0,1,1.98916,3.22142,1.07308,0.252483,2027-03-03,1,0,on,188.43,4.56897,watchlist_config v15,v1.2,v2,raw,1
+2026-12-23,BE,vcs,1,0,B,P2_EXC,85.7143,1,1,0,1.91924,1.26702,0.622912,-0.169611,2027-02-04,0,,on,217.51,7.3512,watchlist_config v15,v1.2,v2,raw,1
+2026-12-23,CRWD,ll_hl_1st_today,1,0,B,R5A_CAUTION,76.1905,1,1,0,1.4953,1.39041,0.489547,-0.0313327,2027-03-02,1,,on,257.07,5.70356,watchlist_config v15,v1.2,v2,raw,1
+2026-12-23,FTNT,momentum97,1,0,W,NO_BREAK;EXT,100,2,0,0,3.45978,6.15155,0.55298,-0.0244387,2027-02-04,1,,on,199.41,5.42882,watchlist_config v15,v1.2,v2,raw,1
+2026-12-23,KMX,wk20,1,0,N,NO_STRUCT;NO_BREAK,95.2381,,0,0,3.15668,3.15732,0.762752,0.123622,2027-04-13,1,,on,59.78,4.28275,watchlist_config v15,v1.2,v2,raw,1
+2026-12-23,MP,wk20,1,0,X,NO_STRUCT;NO_BREAK;R2_4;P2_EXC,85.7143,,0,0,1.65365,0.908698,6.76697,0.772847,2027-02-25,0,,on,40.08,7.70654,watchlist_config v15,v1.2,v2,raw,1
+2026-12-23,NET,ll_hl_2nd_today,1,0,A,,95.2381,2,0,1,2.48751,4.04963,0.368317,-0.145461,2027-02-09,1,4,on,395.37,6.50682,watchlist_config v15,v1.2,v2,raw,1
+2026-12-23,NXPI,ll_hl_1st_today,1,0,B,R5A_CAUTION,76.1905,1,1,0,1.40045,1.31079,0.404124,-0.24571,2027-02-01,1,,on,269.74,4.50751,watchlist_config v15,v1.2,v2,raw,1
+2026-12-23,OKTA,momentum97,1,0,W,NO_BREAK,100,1,0,0,1.76747,2.29576,0.445934,-0.0102431,2027-03-03,1,,on,231.07,6.91164,watchlist_config v15,v1.2,v2,raw,1
+2026-12-23,OLLI,ll_hl_1st_today,1,0,B,P2_EXC,85.7143,1,1,0,1.51645,1.64564,0.647594,0.489288,2027-03-11,0,,on,99.76,4.22831,watchlist_config v15,v1.2,v2,raw,1
+2026-12-23,PLTR,pp2_5d,1,0,W,NO_BREAK;EXT,95.2381,3,0,0,3.14168,3.77931,0.777526,-0.0535426,2027-02-01,1,,on,207.83,4.38276,watchlist_config v15,v1.2,v2,raw,1
+2026-12-23,RBRK,wk20,1,0,W,NO_BREAK;EXT,95.2381,3,0,0,3.17353,3.56005,0.782819,-0.119459,2027-03-11,1,,on,141.25,7.21796,watchlist_config v15,v1.2,v2,raw,1
+2026-12-23,U,pp2_5d,1,0,X,NO_STRUCT;NO_BREAK;P1_RS;R5A_CAUTION,47.619,,0,0,0.905284,1.52456,0.601111,0.161227,2027-02-10,1,,on,51.38,5.94067,watchlist_config v15,v1.2,v2,raw,1
+2026-12-23,WING,vcs,1,0,N,NO_STRUCT;NO_BREAK;R5A_CAUTION;P2_EXC,76.1905,,0,0,1.27436,1.3077,0.753842,0.127918,2027-02-17,0,,on,161.46,5.73491,watchlist_config v15,v1.2,v2,raw,1
+2026-12-23,ZS,ll_hl_1st_today,1,0,A,,80.9524,1,1,0,2.03991,3.82813,0.278028,-0.0328245,2027-02-25,1,,on,287.24,5.68716,watchlist_config v15,v1.2,v2,raw,1
