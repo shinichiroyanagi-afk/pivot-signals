@@ -2511,10 +2511,10 @@
   },
   {
     "date": "2026-12-23",
-    "score": 54.9,
-    "n_events": 71,
-    "score_prov": 53.9,
-    "n_events_prov": 115,
+    "score": 57.9,
+    "n_events": 76,
+    "score_prov": 55.2,
+    "n_events_prov": 116,
     "def": "bh3-a-w20-g5-secondpivot-s2",
     "structure_version": "v2",
     "price_basis": "raw"
