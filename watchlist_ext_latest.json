@@ -1,7 +1,7 @@
 {
   "as_of": "2026-12-24",
   "display_date_jst": "2026-12-25",
-  "generated_at": "2026-12-24T21:40:12.501975+00:00",
+  "generated_at": "2026-12-26T01:11:55.159799+00:00",
   "categories": {
     "ll_hl_1st": [],
     "ll_hl_1st_today": [],
@@ -71,7 +71,36 @@
       }
     ],
     "momentum_pullback": [],
-    "bull4": [],
+    "bull4": [
+      {
+        "ticker": "HSAI",
+        "rs_1m": 100.0,
+        "hybrid_rs": 78.4,
+        "close": 17.770000457763672,
+        "change_pct": 5.71,
+        "adr_pct": 4.225217127733472,
+        "dist_ema21low_adr_mult": 5.137283681646819,
+        "atrx_sma50": 5.839533956906751,
+        "p2_flag": false,
+        "u_mode": "200SMA",
+        "phase": 3,
+        "pivot_1st": 13.218920198440552,
+        "pivot_2nd": 13.960000038146973,
+        "stop": 14.600742907071078,
+        "next_earnings": "2027-03-23",
+        "sector": "Consumer Cyclical",
+        "sector_etf": "XLY",
+        "market_cap": 2293186217.6735687,
+        "rs_1w": 100.0,
+        "rs_3m": 100.0,
+        "rs_6m": 91.26984126984127,
+        "trend_base": 1.0,
+        "hybrid_rs_oratnek": 97.1,
+        "struct_failed_today": false,
+        "struct_pre_fail": null,
+        "vcs_score": 1.5
+      }
+    ],
     "wk20": [
       {
         "ticker": "CLF",
@@ -164,7 +193,7 @@
     "vcs": 1,
     "momentum97": 1,
     "momentum_pullback": 0,
-    "bull4": 0,
+    "bull4": 1,
     "wk20": 1
   },
   "multi3": [],

@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-24",
-  "generated_at": "2026-12-24T21:38:34.497051+00:00",
+  "generated_at": "2026-12-26T01:10:16.608478+00:00",
   "overall_status": "Neutral",
   "indices": [
     {
@@ -12,7 +12,7 @@
       "ema21_ref": 213.63,
       "bullish": true,
       "status": "bullish",
-      "volume_day_pct": -29.5
+      "volume_day_pct": -28.5
     },
     {
       "ticker": "QQQE",
@@ -23,7 +23,7 @@
       "ema21_ref": 112.52,
       "bullish": true,
       "status": "bullish",
-      "volume_day_pct": -6.1
+      "volume_day_pct": -5.8
     },
     {
       "ticker": "SPY",
@@ -34,7 +34,7 @@
       "ema21_ref": 719.02,
       "bullish": true,
       "status": "bullish",
-      "volume_day_pct": -19.0
+      "volume_day_pct": -18.0
     },
     {
       "ticker": "QQQ",
@@ -45,7 +45,7 @@
       "ema21_ref": 654.31,
       "bullish": true,
       "status": "bullish",
-      "volume_day_pct": -41.0
+      "volume_day_pct": -39.9
     },
     {
       "ticker": "SOXX",
@@ -56,7 +56,7 @@
       "ema21_ref": 137.14,
       "bullish": true,
       "status": "bullish",
-      "volume_day_pct": -44.6
+      "volume_day_pct": -44.0
     },
     {
       "ticker": "IWM",
@@ -67,7 +67,7 @@
       "ema21_ref": 265.68,
       "bullish": true,
       "status": "bullish",
-      "volume_day_pct": -47.2
+      "volume_day_pct": -46.6
     },
     {
       "ticker": "^VIX",
@@ -498,26 +498,26 @@
       "dist_52w_high_pct": -10.59
     },
     {
-      "ticker": "SLX",
-      "name": "Steel",
-      "close": 92.55,
-      "rank_now": 44,
-      "rank_1d": 41,
-      "rank_1w": 41,
-      "rank_1m": 46,
-      "day_pct": 0.41,
-      "dist_52w_high_pct": -18.81
-    },
-    {
       "ticker": "QTUM",
       "name": "Quantum Computing",
       "close": 128.68,
-      "rank_now": 41,
+      "rank_now": 44,
       "rank_1d": 36,
       "rank_1w": 67,
       "rank_1m": 28,
       "day_pct": 0.59,
       "dist_52w_high_pct": -24.31
+    },
+    {
+      "ticker": "SLX",
+      "name": "Steel",
+      "close": 92.55,
+      "rank_now": 41,
+      "rank_1d": 41,
+      "rank_1w": 41,
+      "rank_1m": 46,
+      "day_pct": 0.4,
+      "dist_52w_high_pct": -18.82
     },
     {
       "ticker": "JETS",
