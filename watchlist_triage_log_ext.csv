@@ -36,3 +36,4 @@ as_of,ticker,cards,n_cards,multi3,class,reasons,rs_rating,phase,rt1_today,rt2_to
 2026-12-29,ATEN,momentum97,1,0,X,NO_BREAK;R2_3;EXT,100,3,0,0,3.57604,10.4926,0.709409,0.0387681,2027-02-03,1,,on,47.29,5.61714,watchlist_config v15,v1.2,v2,raw,0
 2026-12-30,ATEN,momentum97,1,0,X,NO_BREAK;R2_3;EXT,100,3,0,0,3.95752,11.441,0.993574,0.449751,2027-02-03,1,,on,49.16,5.65101,watchlist_config v15,v1.2,v2,raw,0
 2026-12-30,BB,momentum97;bull4,2,0,X,NO_BREAK;R2_4;EXT,100,3,0,0,4.16372,8.65537,2.98575,1.08393,2027-04-08,1,,on,14.46,6.21584,watchlist_config v15,v1.2,v2,raw,0
+2026-12-31,BB,momentum97,1,0,W,NO_BREAK;EXT;M1_OFF,100,3,0,0,3.68529,8.05164,2.34845,-0.256875,2027-04-08,1,,off,14.34,6.04273,watchlist_config v15,v1.2,v2,raw,0

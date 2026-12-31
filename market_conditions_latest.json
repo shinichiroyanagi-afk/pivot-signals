@@ -1,81 +1,81 @@
 {
-  "as_of": "2026-12-30",
-  "generated_at": "2026-12-30T21:16:43.150738+00:00",
-  "overall_status": "Neutral",
+  "as_of": "2026-12-31",
+  "generated_at": "2026-12-31T21:59:51.416314+00:00",
+  "overall_status": "Negative",
   "indices": [
     {
       "ticker": "RSP",
       "name": "S&P 500 Eq Wt",
-      "close": 215.38,
-      "day_pct": -0.92,
+      "close": 213.32,
+      "day_pct": -0.96,
       "ema21_basis": "low",
-      "ema21_ref": 214.24,
-      "bullish": true,
-      "status": "bullish",
-      "volume_day_pct": 29.9
+      "ema21_ref": 214.06,
+      "bullish": false,
+      "status": "bearish",
+      "volume_day_pct": -8.1
     },
     {
       "ticker": "QQQE",
       "name": "NASDAQ 100 Eq Wt",
-      "close": 114.11,
-      "day_pct": -0.72,
+      "close": 112.92,
+      "day_pct": -1.05,
       "ema21_basis": "low",
-      "ema21_ref": 112.96,
+      "ema21_ref": 112.88,
       "bullish": true,
       "status": "bullish",
-      "volume_day_pct": -85.2
+      "volume_day_pct": -8.3
     },
     {
       "ticker": "SPY",
       "name": "S&P 500",
-      "close": 729.74,
-      "day_pct": -0.89,
+      "close": 723.41,
+      "day_pct": -0.85,
       "ema21_basis": "low",
-      "ema21_ref": 722.21,
+      "ema21_ref": 721.89,
       "bullish": true,
       "status": "bullish",
-      "volume_day_pct": 47.2
+      "volume_day_pct": 16.6
     },
     {
       "ticker": "QQQ",
       "name": "NASDAQ 100",
-      "close": 669.63,
-      "day_pct": -0.75,
+      "close": 662.52,
+      "day_pct": -1.06,
       "ema21_basis": "low",
-      "ema21_ref": 658.23,
+      "ema21_ref": 658.12,
       "bullish": true,
       "status": "bullish",
-      "volume_day_pct": 14.3
+      "volume_day_pct": 11.7
     },
     {
       "ticker": "SOXX",
       "name": "Semiconductors",
-      "close": 137.82,
-      "day_pct": -1.54,
+      "close": 135.67,
+      "day_pct": -1.56,
       "ema21_basis": "low",
-      "ema21_ref": 137.41,
-      "bullish": true,
-      "status": "bullish",
-      "volume_day_pct": 4.9
+      "ema21_ref": 137.13,
+      "bullish": false,
+      "status": "bearish",
+      "volume_day_pct": 8.2
     },
     {
       "ticker": "IWM",
       "name": "Russell 2000",
-      "close": 262.43,
-      "day_pct": -1.56,
+      "close": 259.94,
+      "day_pct": -0.96,
       "ema21_basis": "low",
-      "ema21_ref": 265.37,
+      "ema21_ref": 264.71,
       "bullish": false,
       "status": "bearish",
-      "volume_day_pct": 29.3
+      "volume_day_pct": 43.7
     },
     {
       "ticker": "^VIX",
       "name": "Volatility",
-      "close": 16.87,
-      "day_pct": 8.49,
+      "close": 17.69,
+      "day_pct": 5.17,
       "ema21_basis": "high",
-      "ema21_ref": 20.98,
+      "ema21_ref": 20.84,
       "bullish": true,
       "status": "bullish",
       "volume_day_pct": null
@@ -83,27 +83,42 @@
   ],
   "distribution_days": {
     "SPY": {
-      "today": 6,
-      "d1ago": 5,
+      "today": 7,
+      "d1ago": 6,
       "status": "Correction"
     },
     "QQQ": {
-      "today": 6,
-      "d1ago": 5,
+      "today": 7,
+      "d1ago": 6,
       "status": "Correction"
     }
   },
   "sector_leaders": [
     {
+      "ticker": "XLV",
+      "name": "Health Care",
+      "close": 179.66,
+      "rank_now": 100,
+      "rank_1d": 82,
+      "rank_1w": 91,
+      "rank_1m": 100,
+      "day_pct": -0.58,
+      "dist_52w_high_pct": -6.58,
+      "sector_names": [
+        "Healthcare",
+        "Health Care"
+      ]
+    },
+    {
       "ticker": "XLE",
       "name": "Energy",
-      "close": 62.67,
-      "rank_now": 100,
-      "rank_1d": 91,
+      "close": 62.74,
+      "rank_now": 91,
+      "rank_1d": 100,
       "rank_1w": 64,
       "rank_1m": 18,
-      "day_pct": -0.7,
-      "dist_52w_high_pct": -10.66,
+      "day_pct": 0.11,
+      "dist_52w_high_pct": -10.56,
       "sector_names": [
         "Energy"
       ]
@@ -111,71 +126,56 @@
     {
       "ticker": "XLC",
       "name": "Communication Svcs",
-      "close": 114.5,
-      "rank_now": 91,
-      "rank_1d": 100,
+      "close": 113.92,
+      "rank_now": 82,
+      "rank_1d": 91,
       "rank_1w": 100,
-      "rank_1m": 73,
-      "day_pct": -1.31,
-      "dist_52w_high_pct": -4.9,
+      "rank_1m": 82,
+      "day_pct": -0.51,
+      "dist_52w_high_pct": -5.39,
       "sector_names": [
         "Communication Services"
       ]
     },
     {
-      "ticker": "XLV",
-      "name": "Health Care",
-      "close": 180.7,
-      "rank_now": 82,
-      "rank_1d": 82,
-      "rank_1w": 91,
-      "rank_1m": 100,
-      "day_pct": -0.56,
-      "dist_52w_high_pct": -6.04,
-      "sector_names": [
-        "Healthcare",
-        "Health Care"
-      ]
-    },
-    {
-      "ticker": "XLRE",
-      "name": "Real Estate",
-      "close": 44.29,
-      "rank_now": 73,
-      "rank_1d": 73,
-      "rank_1w": 73,
-      "rank_1m": 45,
-      "day_pct": -1.29,
-      "dist_52w_high_pct": -4.66,
-      "sector_names": [
-        "Real Estate"
-      ]
-    },
-    {
       "ticker": "XLP",
       "name": "Consumer Staples",
-      "close": 88.1,
-      "rank_now": 64,
+      "close": 87.88,
+      "rank_now": 73,
       "rank_1d": 64,
-      "rank_1w": 36,
-      "rank_1m": 91,
-      "day_pct": -1.28,
-      "dist_52w_high_pct": -6.03,
+      "rank_1w": 55,
+      "rank_1m": 73,
+      "day_pct": -0.25,
+      "dist_52w_high_pct": -6.26,
       "sector_names": [
         "Consumer Defensive",
         "Consumer Staples"
       ]
     },
     {
+      "ticker": "XLRE",
+      "name": "Real Estate",
+      "close": 43.7,
+      "rank_now": 64,
+      "rank_1d": 73,
+      "rank_1w": 82,
+      "rank_1m": 45,
+      "day_pct": -1.33,
+      "dist_52w_high_pct": -5.93,
+      "sector_names": [
+        "Real Estate"
+      ]
+    },
+    {
       "ticker": "XLY",
       "name": "Consumer Disc",
-      "close": 117.68,
+      "close": 116.83,
       "rank_now": 55,
       "rank_1d": 55,
-      "rank_1w": 82,
-      "rank_1m": 82,
-      "day_pct": -0.62,
-      "dist_52w_high_pct": -5.86,
+      "rank_1w": 73,
+      "rank_1m": 91,
+      "day_pct": -0.72,
+      "dist_52w_high_pct": -6.54,
       "sector_names": [
         "Consumer Cyclical",
         "Consumer Discretionary"
@@ -184,13 +184,13 @@
     {
       "ticker": "XLU",
       "name": "Utilities",
-      "close": 43.0,
+      "close": 42.62,
       "rank_now": 45,
       "rank_1d": 45,
-      "rank_1w": 55,
-      "rank_1m": 64,
-      "day_pct": -1.35,
-      "dist_52w_high_pct": -10.04,
+      "rank_1w": 45,
+      "rank_1m": 55,
+      "day_pct": -0.88,
+      "dist_52w_high_pct": -10.84,
       "sector_names": [
         "Utilities"
       ]
@@ -198,57 +198,57 @@
     {
       "ticker": "XLF",
       "name": "Financials",
-      "close": 55.43,
+      "close": 54.9,
       "rank_now": 36,
       "rank_1d": 36,
-      "rank_1w": 45,
-      "rank_1m": 55,
+      "rank_1w": 36,
+      "rank_1m": 64,
       "day_pct": -0.96,
-      "dist_52w_high_pct": -7.68,
+      "dist_52w_high_pct": -8.56,
       "sector_names": [
         "Financial Services",
         "Financial"
       ]
     },
     {
-      "ticker": "XLI",
-      "name": "Industrials",
-      "close": 167.89,
-      "rank_now": 27,
-      "rank_1d": 27,
-      "rank_1w": 27,
-      "rank_1m": 27,
-      "day_pct": -0.73,
-      "dist_52w_high_pct": -10.79,
-      "sector_names": [
-        "Industrials"
-      ]
-    },
-    {
       "ticker": "XLB",
       "name": "Materials",
-      "close": 49.13,
-      "rank_now": 18,
+      "close": 48.92,
+      "rank_now": 27,
       "rank_1d": 18,
       "rank_1w": 18,
-      "rank_1m": 36,
-      "day_pct": -1.7,
-      "dist_52w_high_pct": -10.07,
+      "rank_1m": 27,
+      "day_pct": -0.43,
+      "dist_52w_high_pct": -10.45,
       "sector_names": [
         "Basic Materials",
         "Materials"
       ]
     },
     {
+      "ticker": "XLI",
+      "name": "Industrials",
+      "close": 165.39,
+      "rank_now": 18,
+      "rank_1d": 27,
+      "rank_1w": 27,
+      "rank_1m": 36,
+      "day_pct": -1.49,
+      "dist_52w_high_pct": -12.12,
+      "sector_names": [
+        "Industrials"
+      ]
+    },
+    {
       "ticker": "XLK",
       "name": "Technology",
-      "close": 165.25,
+      "close": 162.99,
       "rank_now": 9,
       "rank_1d": 9,
       "rank_1w": 9,
       "rank_1m": 9,
-      "day_pct": -0.63,
-      "dist_52w_high_pct": -18.7,
+      "day_pct": -1.37,
+      "dist_52w_high_pct": -19.81,
       "sector_names": [
         "Technology"
       ]
@@ -258,431 +258,431 @@
     {
       "ticker": "CIBR",
       "name": "Cybersecurity",
-      "close": 124.3,
+      "close": 122.77,
       "rank_now": 100,
       "rank_1d": 100,
       "rank_1w": 100,
-      "rank_1m": 79,
-      "day_pct": 3.03,
-      "dist_52w_high_pct": -1.56
-    },
-    {
-      "ticker": "BOAT",
-      "name": "Marine Shipping",
-      "close": 49.62,
-      "rank_now": 97,
-      "rank_1d": 97,
-      "rank_1w": 95,
-      "rank_1m": 72,
-      "day_pct": -6.82,
-      "dist_52w_high_pct": -10.58
+      "rank_1m": 85,
+      "day_pct": -1.23,
+      "dist_52w_high_pct": -2.77
     },
     {
       "ticker": "IHI",
       "name": "Medical Devices",
-      "close": 57.08,
+      "close": 56.79,
+      "rank_now": 97,
+      "rank_1d": 95,
+      "rank_1w": 90,
+      "rank_1m": 97,
+      "day_pct": -0.51,
+      "dist_52w_high_pct": -12.24
+    },
+    {
+      "ticker": "BOAT",
+      "name": "Marine Shipping",
+      "close": 49.58,
       "rank_now": 95,
-      "rank_1d": 92,
-      "rank_1w": 87,
-      "rank_1m": 95,
-      "day_pct": 0.16,
-      "dist_52w_high_pct": -11.79
+      "rank_1d": 97,
+      "rank_1w": 95,
+      "rank_1m": 72,
+      "day_pct": -0.08,
+      "dist_52w_high_pct": -10.66
     },
     {
       "ticker": "IGV",
       "name": "Software",
-      "close": 105.59,
+      "close": 104.72,
       "rank_now": 92,
-      "rank_1d": 95,
+      "rank_1d": 92,
       "rank_1w": 92,
-      "rank_1m": 54,
-      "day_pct": 0.89,
-      "dist_52w_high_pct": -7.13
-    },
-    {
-      "ticker": "PEJ",
-      "name": "Leisure",
-      "close": 69.06,
-      "rank_now": 90,
-      "rank_1d": 90,
-      "rank_1w": 90,
-      "rank_1m": 90,
-      "day_pct": -0.48,
-      "dist_52w_high_pct": -2.26
+      "rank_1m": 56,
+      "day_pct": -0.82,
+      "dist_52w_high_pct": -7.9
     },
     {
       "ticker": "IBB",
       "name": "Biotechnology",
-      "close": 218.23,
-      "rank_now": 87,
+      "close": 217.15,
+      "rank_now": 90,
       "rank_1d": 87,
       "rank_1w": 97,
       "rank_1m": 100,
-      "day_pct": -0.96,
-      "dist_52w_high_pct": -5.08
+      "day_pct": -0.49,
+      "dist_52w_high_pct": -5.55
+    },
+    {
+      "ticker": "PEJ",
+      "name": "Leisure",
+      "close": 67.89,
+      "rank_now": 87,
+      "rank_1d": 90,
+      "rank_1w": 85,
+      "rank_1m": 92,
+      "day_pct": -1.69,
+      "dist_52w_high_pct": -3.92
     },
     {
       "ticker": "ITA",
       "name": "Aerospace & Defense",
-      "close": 74.83,
+      "close": 73.43,
       "rank_now": 85,
       "rank_1d": 85,
-      "rank_1w": 85,
-      "rank_1m": 67,
-      "day_pct": -0.28,
-      "dist_52w_high_pct": -12.51
+      "rank_1w": 87,
+      "rank_1m": 69,
+      "day_pct": -1.87,
+      "dist_52w_high_pct": -14.15
     },
     {
       "ticker": "KIE",
       "name": "Insurance",
-      "close": 61.63,
+      "close": 61.29,
       "rank_now": 82,
-      "rank_1d": 77,
-      "rank_1w": 54,
-      "rank_1m": 97,
-      "day_pct": -0.92,
-      "dist_52w_high_pct": -8.29
+      "rank_1d": 82,
+      "rank_1w": 74,
+      "rank_1m": 90,
+      "day_pct": -0.55,
+      "dist_52w_high_pct": -8.79
     },
     {
       "ticker": "IPAY",
       "name": "Mobile Payments",
-      "close": 46.73,
+      "close": 46.37,
       "rank_now": 79,
-      "rank_1d": 82,
-      "rank_1w": 77,
-      "rank_1m": 77,
-      "day_pct": -1.6,
-      "dist_52w_high_pct": -13.06
-    },
-    {
-      "ticker": "POWR",
-      "name": "Power/Infrastructure",
-      "close": 24.17,
-      "rank_now": 77,
-      "rank_1d": 67,
-      "rank_1w": 67,
-      "rank_1m": 59,
-      "day_pct": -1.23,
-      "dist_52w_high_pct": -15.01
-    },
-    {
-      "ticker": "IYT",
-      "name": "Transportation",
-      "close": 79.87,
-      "rank_now": 74,
-      "rank_1d": 64,
-      "rank_1w": 51,
-      "rank_1m": 74,
-      "day_pct": -0.6,
-      "dist_52w_high_pct": -11.31
-    },
-    {
-      "ticker": "XOP",
-      "name": "Oil & Gas Exploration",
-      "close": 164.86,
-      "rank_now": 72,
       "rank_1d": 79,
-      "rank_1w": 41,
-      "rank_1m": 51,
-      "day_pct": -1.28,
-      "dist_52w_high_pct": -19.99
-    },
-    {
-      "ticker": "IAI",
-      "name": "Broker-Dealers",
-      "close": 170.17,
-      "rank_now": 69,
-      "rank_1d": 74,
-      "rank_1w": 59,
-      "rank_1m": 56,
-      "day_pct": -1.07,
-      "dist_52w_high_pct": -14.09
+      "rank_1w": 77,
+      "rank_1m": 74,
+      "day_pct": -0.77,
+      "dist_52w_high_pct": -13.73
     },
     {
       "ticker": "MOO",
       "name": "Agribusiness",
-      "close": 77.62,
-      "rank_now": 67,
-      "rank_1d": 59,
-      "rank_1w": 44,
-      "rank_1m": 69,
-      "day_pct": -0.87,
-      "dist_52w_high_pct": -13.08
+      "close": 77.39,
+      "rank_now": 77,
+      "rank_1d": 67,
+      "rank_1w": 49,
+      "rank_1m": 64,
+      "day_pct": -0.3,
+      "dist_52w_high_pct": -13.34
     },
     {
       "ticker": "XBI",
       "name": "Biotech/SPDR",
-      "close": 152.63,
-      "rank_now": 64,
-      "rank_1d": 69,
+      "close": 152.01,
+      "rank_now": 74,
+      "rank_1d": 64,
       "rank_1w": 82,
-      "rank_1m": 92,
-      "day_pct": -1.35,
-      "dist_52w_high_pct": -10.16
+      "rank_1m": 95,
+      "day_pct": -0.41,
+      "dist_52w_high_pct": -10.52
+    },
+    {
+      "ticker": "XOP",
+      "name": "Oil & Gas Exploration",
+      "close": 165.96,
+      "rank_now": 72,
+      "rank_1d": 72,
+      "rank_1w": 54,
+      "rank_1m": 38,
+      "day_pct": 0.67,
+      "dist_52w_high_pct": -19.46
     },
     {
       "ticker": "XRT",
       "name": "Retail",
-      "close": 83.32,
-      "rank_now": 62,
+      "close": 82.68,
+      "rank_now": 69,
       "rank_1d": 62,
-      "rank_1w": 62,
-      "rank_1m": 85,
-      "day_pct": -1.96,
-      "dist_52w_high_pct": -12.23
+      "rank_1w": 67,
+      "rank_1m": 79,
+      "day_pct": -0.77,
+      "dist_52w_high_pct": -12.9
     },
     {
-      "ticker": "JETS",
-      "name": "Airlines",
-      "close": 28.1,
-      "rank_now": 59,
-      "rank_1d": 49,
-      "rank_1w": 46,
-      "rank_1m": 82,
-      "day_pct": 1.19,
-      "dist_52w_high_pct": -17.5
+      "ticker": "IYT",
+      "name": "Transportation",
+      "close": 79.03,
+      "rank_now": 67,
+      "rank_1d": 74,
+      "rank_1w": 72,
+      "rank_1m": 77,
+      "day_pct": -1.05,
+      "dist_52w_high_pct": -12.25
+    },
+    {
+      "ticker": "IAI",
+      "name": "Broker-Dealers",
+      "close": 168.83,
+      "rank_now": 64,
+      "rank_1d": 69,
+      "rank_1w": 56,
+      "rank_1m": 62,
+      "day_pct": -0.79,
+      "dist_52w_high_pct": -14.77
     },
     {
       "ticker": "UFO",
       "name": "Space",
-      "close": 40.38,
-      "rank_now": 56,
-      "rank_1d": 72,
-      "rank_1w": 79,
-      "rank_1m": 38,
-      "day_pct": -1.1,
-      "dist_52w_high_pct": -40.8
-    },
-    {
-      "ticker": "IPO",
-      "name": "Renaissance IPO",
-      "close": 47.76,
-      "rank_now": 54,
+      "close": 40.22,
+      "rank_now": 62,
       "rank_1d": 56,
-      "rank_1w": 72,
-      "rank_1m": 36,
-      "day_pct": -0.15,
-      "dist_52w_high_pct": -20.84
+      "rank_1w": 79,
+      "rank_1m": 44,
+      "day_pct": -0.4,
+      "dist_52w_high_pct": -41.04
     },
     {
-      "ticker": "SLX",
-      "name": "Steel",
-      "close": 91.8,
-      "rank_now": 51,
-      "rank_1d": 54,
-      "rank_1w": 38,
-      "rank_1m": 46,
-      "day_pct": -0.81,
-      "dist_52w_high_pct": -19.47
-    },
-    {
-      "ticker": "WQTM",
-      "name": "Pure-Play Quantum Computing",
-      "close": 26.29,
-      "rank_now": 49,
-      "rank_1d": 51,
-      "rank_1w": 74,
-      "rank_1m": 15,
-      "day_pct": 0.34,
-      "dist_52w_high_pct": -36.46
+      "ticker": "POWR",
+      "name": "Power/Infrastructure",
+      "close": 23.91,
+      "rank_now": 59,
+      "rank_1d": 77,
+      "rank_1w": 59,
+      "rank_1m": 67,
+      "day_pct": -1.08,
+      "dist_52w_high_pct": -15.93
     },
     {
       "ticker": "KWEB",
       "name": "China Internet",
-      "close": 21.56,
-      "rank_now": 46,
+      "close": 21.72,
+      "rank_now": 56,
       "rank_1d": 46,
-      "rank_1w": 56,
-      "rank_1m": 44,
-      "day_pct": -0.55,
-      "dist_52w_high_pct": -42.86
+      "rank_1w": 64,
+      "rank_1m": 31,
+      "day_pct": 0.74,
+      "dist_52w_high_pct": -42.43
+    },
+    {
+      "ticker": "SLX",
+      "name": "Steel",
+      "close": 91.65,
+      "rank_now": 54,
+      "rank_1d": 51,
+      "rank_1w": 41,
+      "rank_1m": 41,
+      "day_pct": -0.17,
+      "dist_52w_high_pct": -19.61
+    },
+    {
+      "ticker": "IPO",
+      "name": "Renaissance IPO",
+      "close": 46.99,
+      "rank_now": 51,
+      "rank_1d": 54,
+      "rank_1w": 69,
+      "rank_1m": 49,
+      "day_pct": -1.61,
+      "dist_52w_high_pct": -22.11
     },
     {
       "ticker": "GDX",
       "name": "Gold Miners",
-      "close": 74.08,
-      "rank_now": 44,
-      "rank_1d": 41,
-      "rank_1w": 69,
-      "rank_1m": 49,
-      "day_pct": -1.55,
-      "dist_52w_high_pct": -36.78
-    },
-    {
-      "ticker": "QTUM",
-      "name": "Quantum Computing",
-      "close": 126.0,
-      "rank_now": 41,
+      "close": 75.06,
+      "rank_now": 49,
       "rank_1d": 44,
-      "rank_1w": 64,
-      "rank_1m": 31,
-      "day_pct": -0.43,
-      "dist_52w_high_pct": -25.88
+      "rank_1w": 62,
+      "rank_1m": 51,
+      "day_pct": 1.32,
+      "dist_52w_high_pct": -35.94
     },
     {
-      "ticker": "FINX",
-      "name": "FinTech",
-      "close": 21.5,
-      "rank_now": 38,
-      "rank_1d": 38,
-      "rank_1w": 36,
-      "rank_1m": 41,
-      "day_pct": -1.76,
-      "dist_52w_high_pct": -30.14
-    },
-    {
-      "ticker": "WOOD",
-      "name": "Timber",
-      "close": 59.59,
-      "rank_now": 36,
-      "rank_1d": 31,
-      "rank_1w": 15,
-      "rank_1m": 62,
-      "day_pct": -0.77,
-      "dist_52w_high_pct": -28.47
+      "ticker": "JETS",
+      "name": "Airlines",
+      "close": 27.1,
+      "rank_now": 46,
+      "rank_1d": 59,
+      "rank_1w": 44,
+      "rank_1m": 87,
+      "day_pct": -3.56,
+      "dist_52w_high_pct": -20.43
     },
     {
       "ticker": "KARS",
       "name": "EV & Future Mobility",
-      "close": 23.69,
-      "rank_now": 33,
-      "rank_1d": 28,
-      "rank_1w": 31,
-      "rank_1m": 28,
-      "day_pct": 0.17,
-      "dist_52w_high_pct": -37.85
-    },
-    {
-      "ticker": "TAN",
-      "name": "Solar",
-      "close": 38.01,
-      "rank_now": 31,
-      "rank_1d": 36,
-      "rank_1w": 33,
-      "rank_1m": 21,
-      "day_pct": -1.63,
-      "dist_52w_high_pct": -49.72
-    },
-    {
-      "ticker": "ICLN",
-      "name": "Clean Energy",
-      "close": 14.73,
-      "rank_now": 28,
+      "close": 24.03,
+      "rank_now": 44,
       "rank_1d": 33,
       "rank_1w": 28,
-      "rank_1m": 33,
+      "rank_1m": 23,
+      "day_pct": 1.46,
+      "dist_52w_high_pct": -36.95
+    },
+    {
+      "ticker": "WOOD",
+      "name": "Timber",
+      "close": 59.26,
+      "rank_now": 41,
+      "rank_1d": 36,
+      "rank_1w": 26,
+      "rank_1m": 54,
+      "day_pct": -0.55,
+      "dist_52w_high_pct": -28.88
+    },
+    {
+      "ticker": "WQTM",
+      "name": "Pure-Play Quantum Computing",
+      "close": 25.67,
+      "rank_now": 38,
+      "rank_1d": 49,
+      "rank_1w": 51,
+      "rank_1m": 15,
+      "day_pct": -2.36,
+      "dist_52w_high_pct": -37.96
+    },
+    {
+      "ticker": "FINX",
+      "name": "FinTech",
+      "close": 21.3,
+      "rank_now": 36,
+      "rank_1d": 38,
+      "rank_1w": 38,
+      "rank_1m": 46,
       "day_pct": -0.94,
-      "dist_52w_high_pct": -38.06
+      "dist_52w_high_pct": -30.8
     },
     {
       "ticker": "SIL",
       "name": "Silver Miners",
-      "close": 66.58,
-      "rank_now": 26,
+      "close": 68.07,
+      "rank_now": 33,
       "rank_1d": 26,
-      "rank_1w": 49,
-      "rank_1m": 26,
-      "day_pct": -2.07,
-      "dist_52w_high_pct": -44.16
+      "rank_1w": 46,
+      "rank_1m": 28,
+      "day_pct": 2.24,
+      "dist_52w_high_pct": -42.91
     },
     {
-      "ticker": "ITB",
-      "name": "Home Construction",
-      "close": 82.07,
-      "rank_now": 23,
-      "rank_1d": 18,
-      "rank_1w": 18,
-      "rank_1m": 87,
-      "day_pct": -2.37,
-      "dist_52w_high_pct": -28.8
-    },
-    {
-      "ticker": "LIT",
-      "name": "Lithium & Battery Tech",
-      "close": 54.83,
-      "rank_now": 21,
-      "rank_1d": 21,
-      "rank_1w": 23,
-      "rank_1m": 23,
-      "day_pct": 0.07,
-      "dist_52w_high_pct": -40.39
-    },
-    {
-      "ticker": "URA",
-      "name": "Uranium",
-      "close": 29.53,
-      "rank_now": 18,
-      "rank_1d": 23,
-      "rank_1w": 21,
-      "rank_1m": 8,
-      "day_pct": -1.99,
-      "dist_52w_high_pct": -52.59
-    },
-    {
-      "ticker": "KRE",
-      "name": "Regional Banks",
-      "close": 60.1,
-      "rank_now": 15,
-      "rank_1d": 15,
-      "rank_1w": 10,
-      "rank_1m": 64,
-      "day_pct": -1.77,
-      "dist_52w_high_pct": -23.29
-    },
-    {
-      "ticker": "REMX",
-      "name": "Rare Earth/Strategic Metals",
-      "close": 47.24,
-      "rank_now": 13,
-      "rank_1d": 5,
-      "rank_1w": 5,
-      "rank_1m": 5,
-      "day_pct": -0.21,
-      "dist_52w_high_pct": -57.65
-    },
-    {
-      "ticker": "SMH",
-      "name": "Semiconductors (VanEck)",
-      "close": 437.14,
-      "rank_now": 10,
-      "rank_1d": 13,
-      "rank_1w": 26,
-      "rank_1m": 18,
-      "day_pct": -1.55,
-      "dist_52w_high_pct": -34.93
+      "ticker": "QTUM",
+      "name": "Quantum Computing",
+      "close": 124.41,
+      "rank_now": 31,
+      "rank_1d": 41,
+      "rank_1w": 36,
+      "rank_1m": 33,
+      "day_pct": -1.26,
+      "dist_52w_high_pct": -26.82
     },
     {
       "ticker": "COPX",
       "name": "Copper Miners",
-      "close": 58.6,
+      "close": 62.87,
+      "rank_now": 28,
+      "rank_1d": 8,
+      "rank_1w": 15,
+      "rank_1m": 10,
+      "day_pct": 7.29,
+      "dist_52w_high_pct": -37.12
+    },
+    {
+      "ticker": "ICLN",
+      "name": "Clean Energy",
+      "close": 14.66,
+      "rank_now": 26,
+      "rank_1d": 28,
+      "rank_1w": 31,
+      "rank_1m": 36,
+      "day_pct": -0.48,
+      "dist_52w_high_pct": -38.35
+    },
+    {
+      "ticker": "TAN",
+      "name": "Solar",
+      "close": 37.69,
+      "rank_now": 23,
+      "rank_1d": 31,
+      "rank_1w": 33,
+      "rank_1m": 21,
+      "day_pct": -0.84,
+      "dist_52w_high_pct": -50.15
+    },
+    {
+      "ticker": "LIT",
+      "name": "Lithium & Battery Tech",
+      "close": 55.54,
+      "rank_now": 21,
+      "rank_1d": 21,
+      "rank_1w": 18,
+      "rank_1m": 13,
+      "day_pct": 1.29,
+      "dist_52w_high_pct": -39.62
+    },
+    {
+      "ticker": "ITB",
+      "name": "Home Construction",
+      "close": 80.91,
+      "rank_now": 18,
+      "rank_1d": 23,
+      "rank_1w": 21,
+      "rank_1m": 82,
+      "day_pct": -1.41,
+      "dist_52w_high_pct": -29.8
+    },
+    {
+      "ticker": "URA",
+      "name": "Uranium",
+      "close": 29.76,
+      "rank_now": 15,
+      "rank_1d": 18,
+      "rank_1w": 23,
+      "rank_1m": 8,
+      "day_pct": 0.78,
+      "dist_52w_high_pct": -52.22
+    },
+    {
+      "ticker": "KRE",
+      "name": "Regional Banks",
+      "close": 59.86,
+      "rank_now": 13,
+      "rank_1d": 15,
+      "rank_1w": 13,
+      "rank_1m": 59,
+      "day_pct": -0.4,
+      "dist_52w_high_pct": -23.6
+    },
+    {
+      "ticker": "REMX",
+      "name": "Rare Earth/Strategic Metals",
+      "close": 48.38,
+      "rank_now": 10,
+      "rank_1d": 13,
+      "rank_1w": 8,
+      "rank_1m": 5,
+      "day_pct": 2.41,
+      "dist_52w_high_pct": -56.63
+    },
+    {
+      "ticker": "SMH",
+      "name": "Semiconductors (VanEck)",
+      "close": 431.04,
       "rank_now": 8,
       "rank_1d": 10,
-      "rank_1w": 13,
-      "rank_1m": 10,
-      "day_pct": -2.01,
-      "dist_52w_high_pct": -41.39
+      "rank_1w": 10,
+      "rank_1m": 26,
+      "day_pct": -1.4,
+      "dist_52w_high_pct": -35.84
     },
     {
       "ticker": "BLOK",
       "name": "Blockchain",
-      "close": 43.25,
+      "close": 43.12,
       "rank_now": 5,
-      "rank_1d": 8,
-      "rank_1w": 8,
-      "rank_1m": 13,
-      "day_pct": -2.52,
-      "dist_52w_high_pct": -37.69
+      "rank_1d": 5,
+      "rank_1w": 5,
+      "rank_1m": 18,
+      "day_pct": -0.3,
+      "dist_52w_high_pct": -37.88
     },
     {
       "ticker": "WGMI",
       "name": "Bitcoin Miners",
-      "close": 21.22,
+      "close": 20.76,
       "rank_now": 3,
       "rank_1d": 3,
       "rank_1w": 3,
       "rank_1m": 3,
-      "day_pct": -5.52,
-      "dist_52w_high_pct": -72.42
+      "day_pct": -2.17,
+      "dist_52w_high_pct": -73.02
     }
   ]
 }
